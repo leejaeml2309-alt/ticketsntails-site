@@ -1,4 +1,4 @@
-/* ticketsntails.com · Pawpartout Life Design & Legacy — small additions to pp.css + blog.css (2026-11-28) */
+/* ticketsntails.com · Pawpartout Life Design & Legacy — small additions to pp.css + journal.css (2026-11-28) */
 .tnt-pp-link{margin-left:auto;display:inline-flex;align-items:center;min-height:44px;padding:0 4px;
  font:500 .74rem/1 var(--jl-sans,"Inter",system-ui,sans-serif);letter-spacing:.16em;text-transform:uppercase;
  color:#9aa3b8;text-decoration:none}
@@ -56,3 +56,53 @@
 .tnt-soon-lead{margin:0 auto 28px;max-width:36rem;font:400 1.08rem/1.55 var(--jl-sans,"Inter",system-ui,sans-serif);color:#cfd4df}
 .tnt-soon-actions{margin:0;display:flex;justify-content:center}
 .tnt-soon-actions .pp-btn{box-sizing:border-box}
+
+/* 2026-12-01 · LIFE & LEGACY calibration */
+/* home gates: title sits in the top band so the dog and the sleeping cat stay visible */
+.jl-gate{align-items:flex-start;padding-top:7%}
+.jl-gate-scrim{background:linear-gradient(180deg,rgba(7,13,26,.62) 0%,rgba(7,13,26,.34) 26%,rgba(7,13,26,.06) 52%,rgba(7,13,26,0) 100%)}
+.jl-gate-title{text-shadow:0 2px 14px rgba(1,4,13,.55)}
+
+/* landing intro line */
+.jl-landing{padding-top:22px;padding-bottom:40px}
+.jl-landing .jl-landing-title{margin-bottom:8px}
+.jl-landing-intro{margin:0 auto 22px;max-width:46rem;text-align:center;font:400 1.02rem/1.5 var(--jl-sans,"Inter",sans-serif);color:#c9cfdc;text-wrap:balance}
+
+/* identical 3-up cards on LIFE and LEGACY (same card size on both pages) */
+.jl-landing .jl-card-body{padding:14px 18px}
+.jl-landing .jl-card-title{height:56px;flex:0 0 56px;font-size:1.18rem}
+@media (min-width:1000px){
+ .jl-grid.jl-grid3{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+ .jl-grid.jl-grid3.jl-grid-n2{grid-template-columns:repeat(2,calc((100% - 48px)/3));justify-content:center}
+}
+
+/* breadcrumb */
+.tnt-crumbs{margin:18px 0 10px;font:500 .8rem/1.4 var(--jl-sans,"Inter",sans-serif)}
+.tnt-crumbs span{margin:0 .35em;color:var(--jl-muted,#8f98ab)}
+.tnt-soon .tnt-crumbs{text-align:center;margin-bottom:22px}
+
+/* real photographs in Legacy stories */
+.tnt-photos{margin:0 0 32px}
+.tnt-photos img{display:block;width:100%;height:auto;border:1px solid rgba(212,175,99,.35);background:#0b1326}
+.tnt-photos figcaption{grid-column:1/-1;padding:10px 4px 0;font-size:.88rem;line-height:1.5;color:var(--jl-muted,#8f98ab);font-style:italic}
+.tnt-photos-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:760px}
+.tnt-photos-3 img{aspect-ratio:3/4;object-fit:cover}
+.tnt-photo-hero{max-width:520px}
+.tnt-photo-hero img{aspect-ratio:1/1;object-fit:cover}
+.tnt-photos-wide{max-width:760px;margin-top:8px}
+.tnt-photos-wide img{aspect-ratio:3/1;object-fit:cover}
+@media (max-width:420px){.tnt-photos-3{gap:6px}}
+@media (min-width:1000px){
+ .jl-landing .jl-grid3 .jl-card-photo{aspect-ratio:16/10}
+ .jl-landing .jl-grid3 .jl-card-body{padding:12px 18px}
+ .jl-landing .jl-grid3 .jl-card-title{height:30px;flex:0 0 30px;white-space:nowrap;text-overflow:ellipsis}
+}
+.jl-landing .jl-grid3 .jl-card-body{padding-left:30px;padding-right:30px}
+/* Lili story: real photo beside the title on wide screens so the lede stays on the first screen */
+@media (min-width:1000px){
+ .tnt-story-side{display:grid;grid-template-columns:minmax(0,1fr) 400px;column-gap:48px;align-items:start}
+ .tnt-story-side > *{grid-column:1}
+ .tnt-story-side > .tnt-photo-hero{grid-column:2;grid-row:1 / span 4;margin:18px 0 0;max-width:none}
+}
+.tnt-crumbs [aria-current]{color:var(--jl-muted,#8f98ab)}
+.tnt-crumbs [aria-current]{margin:0}

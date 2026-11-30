@@ -1,9 +1,9 @@
 # Pawpartout · Life Design & Legacy (ticketsntails.com)
 
 Static site for GitHub Pages, served at https://ticketsntails.com/ (custom domain in `CNAME`).
-Since 28 November 2026 this domain hosts Pawpartout's journal: **Life Design** (four design dossiers and the
-3D Pet-Interior Studio) and **Legacy** (The Great Book, The Designer's Craft and the household's stories).
-Tickets & Tails no longer exists as a separate travel blog; its old URLs are redirect stubs.
+Since 28 November 2026 this domain hosts Pawpartout's **Life Design** (four design dossiers, The Designer's Craft and the
+3D Pet-Interior Studio) and **Legacy** (only special stories of animals and their people, with real photographs).
+The former Tickets & Tails travel pages are gone; their old URLs are redirect stubs. Since 1 December 2026 `/the-great-book/` is a stub to `/legacy/`.
 
 - No ads. Google Analytics `G-K45B2WNXMC` is the only tag.
 - The public `/studio/` page is a Coming soon placeholder. The 3D Studio code lives on the `studio-3d-dev-20261128` branch (vendored three.js r187, no CDN).
