@@ -106,3 +106,18 @@
 }
 .tnt-crumbs [aria-current]{color:var(--jl-muted,#8f98ab)}
 .tnt-crumbs [aria-current]{margin:0}
+
+/* 2026-12-01 · Marc's memoir — Source Serif 4 (OFL), self-hosted */
+@font-face{font-family:"Source Serif 4";src:url(/fonts/source-serif-4-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(/fonts/source-serif-4-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(/fonts/source-serif-4-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+.tnt-memoir{max-width:66ch;margin:0 auto}
+.tnt-memoir h1{max-width:none;margin-bottom:12px}
+.tnt-memoir-text{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-size:1.1875rem;line-height:1.76;color:#e9e3d3;
+ font-optical-sizing:auto;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;hyphens:manual;font-kerning:normal}
+.tnt-memoir-text p{margin:0 0 1.15em}
+.tnt-memoir-text p:first-child::first-letter{float:left;font-family:var(--jl-serif,"Bodoni Moda",serif);font-weight:900;font-size:3.6em;line-height:.82;margin:.06em .1em 0 0;color:var(--jl-gold,#d4af63)}
+.tnt-memoir-text p + p{text-indent:0}
+.tnt-memoir-end{width:150px;margin:34px auto 0;opacity:.9}
+.tnt-memoir-end svg{display:block;width:150px;height:30px}
+@media (max-width:720px){.tnt-memoir-text{font-size:1.125rem;line-height:1.72}}
