@@ -1,8 +1,8 @@
 /* ticketsntails.com · Pawpartout Life Design & Legacy — small additions to pp.css + journal.css (2026-11-28) */
-.tnt-pp-link{margin-left:auto;display:inline-flex;align-items:center;min-height:44px;padding:0 4px;
- font:500 .74rem/1 var(--jl-sans,"Inter",system-ui,sans-serif);letter-spacing:.16em;text-transform:uppercase;
- color:#9aa3b8;text-decoration:none}
-.tnt-pp-link:hover,.tnt-pp-link:focus-visible{color:var(--jl-gold-hi,#f3d98f)}
+.tnt-pp-link{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;flex:none;
+ width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border-radius:50%;text-decoration:none;line-height:0;overflow:hidden}
+.tnt-pp-link picture,.tnt-pp-link img{display:block;width:36px;height:36px;border-radius:50%}
+.tnt-pp-link:hover,.tnt-pp-link:focus-visible{box-shadow:0 0 0 2px var(--jl-gold-hi,#f3d98f)}
 
 /* home title */
 .tnt-title{margin:0 0 6px;text-align:center;font-family:var(--jl-serif,"Bodoni Moda",serif);font-weight:900;
