@@ -808,3 +808,53 @@ a.jl-gate:focus-visible{outline:2px solid var(--jl-gold);outline-offset:3px}
   font-size:.8rem;
   color:#8f98ab;
 }
+
+
+/* 2026-12-01hc · systematic text centering (comfortable centered column for long-form) */
+.jl-kicker,
+.jl-hero h1,
+.jl-hero .jl-sub,
+.jl-h2,
+.jl-lead,
+.jl-card-title,
+.jl-card-deck,
+.jl-folio,
+.jl-cta,
+.jl-article h1,
+.jl-deck,
+.jl-founder-kicker,
+.jl-founder-title,
+.jl-founder-deck,
+.jl-founder-cta,
+.jl-chapter h2,
+.jl-landing .jl-card-title,
+.jl-prose h2{
+  text-align:center;
+}
+.jl-hero h1,
+.jl-hero .jl-sub,
+.jl-lead,
+.jl-h2,
+.jl-deck,
+.jl-article h1,
+.jl-founder-deck,
+.jl-prose{
+  margin-left:auto;
+  margin-right:auto;
+}
+.jl-prose{max-width:66ch;text-align:center;}
+.jl-prose ul,
+.jl-prose ol{
+  display:table;
+  margin-left:auto;
+  margin-right:auto;
+  text-align:left;
+  padding-left:1.15em;
+}
+.jl-headrow{
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+}
+.jl-headrow .jl-cartouche{margin-top:0;margin-bottom:8px;}
+.jl-filters{justify-content:center;}
